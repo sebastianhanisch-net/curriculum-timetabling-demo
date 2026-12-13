@@ -1,0 +1,65 @@
+Abstimmung n20_locker_s91001 fertig
+Abstimmung n20_dicht_s91101 fertig
+Abstimmung n40_locker_s92001 fertig
+Abstimmung n40_locker_s92002 fertig
+Abstimmung n40_dicht_s92101 fertig
+Abstimmung n40_dicht_s92102 fertig
+Gewählt: {'SA': {'T0': 10.0, 'Tend': 0.1}, 'FO': {'mind_kurse': 4, 'teilzeit_s': 0.3}}
+n10_locker_s40001 nl 22 R2 6 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_locker_s40002 nl 28 R2 21 {'SA': [0, 1, 0], 'FO': [0, 2, 1], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_locker_s40003 nl 22 R2 5 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_locker_s40004 nl 22 R2 13 {'SA': [2, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_locker_s40005 nl 28 R2 13 {'SA': [2, 2, 2], 'FO': [2, 2, 2], 'CP': [2, 2], 'CProh': [2, 2]}
+n10_dicht_s40101 nl 24 R2 17 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_dicht_s40102 nl 24 R2 24 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_dicht_s40103 nl 26 R2 6 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_dicht_s40104 nl 28 R2 20 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n10_dicht_s40105 nl 28 R2 20 {'SA': [1, 0, 0], 'FO': [1, 1, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n20_locker_s41001 nl 52 R2 26 {'SA': [9, 10, 9], 'FO': [3, 4, 7], 'CP': [2, 2], 'CProh': [2, 2]}
+n20_locker_s41002 nl 53 R2 26 {'SA': [2, 4, 2], 'FO': [2, 0, 7], 'CP': [0, 0], 'CProh': [0, 0]}
+n20_locker_s41003 nl 42 R2 12 {'SA': [0, 4, 4], 'FO': [2, 2, 2], 'CP': [0, 0], 'CProh': [0, 0]}
+n20_locker_s41004 nl 47 R2 9 {'SA': [0, 0, 0], 'FO': [0, 0, 0], 'CP': [0, 0], 'CProh': [0, 0]}
+n20_locker_s41005 nl 47 R2 24 {'SA': [6, 3, 3], 'FO': [2, 4, 2], 'CP': [0, 0], 'CProh': [0, 0]}
+n20_dicht_s41101 nl 43 R2 26 {'SA': [5, 5, 7], 'FO': [12, 6, 8], 'CP': [0, 1], 'CProh': [18, 3]}
+n20_dicht_s41102 nl 60 R2 95 {'SA': [10, 8, 9], 'FO': [71, 71, 72], 'CP': [95, 95], 'CProh': [145, 92]}
+n20_dicht_s41103 nl 51 R2 38 {'SA': [3, 3, 4], 'FO': [5, 9, 10], 'CP': [37, 23], 'CProh': [8, 17]}
+n20_dicht_s41104 nl 48 R2 364 {'SA': [34, 38, 31], 'FO': [224, 218, 234], 'CP': [92, 94], 'CProh': [50, 73]}
+n20_dicht_s41105 nl 51 R2 503 {'SA': [74, 70, 70], 'FO': [138, 137, 120], 'CP': [198, 216], 'CProh': [134, 173]}
+n40_locker_s42001 nl 99 R2 38 {'SA': [13, 16, 15], 'FO': [24, 19, 14], 'CP': [38, 38], 'CProh': [38, 38]}
+n40_locker_s42002 nl 93 R2 47 {'SA': [6, 2, 7], 'FO': [14, 7, 7], 'CP': [47, 47], 'CProh': [47, 47]}
+n40_locker_s42003 nl 106 R2 26 {'SA': [8, 4, 6], 'FO': [5, 7, 6], 'CP': [26, 26], 'CProh': [217, 26]}
+n40_locker_s42004 nl 92 R2 37 {'SA': [29, 29, 16], 'FO': [28, 26, 25], 'CP': [26, 30], 'CProh': [37, 37]}
+n40_locker_s42005 nl 103 R2 45 {'SA': [7, 8, 7], 'FO': [18, 26, 23], 'CP': [45, 45], 'CProh': [45, 45]}
+n40_dicht_s42101 nl 108 R2 321 {'SA': [168, 182, 179], 'FO': [250, 264, 240], 'CP': [321, 321], 'CProh': [321, 321]}
+n40_dicht_s42102 nl 100 R2 713 {'SA': [295, 305, 284], 'FO': [656, 656, 638], 'CP': [713, 691], 'CProh': [713, 713]}
+n40_dicht_s42103 nl 108 R2 394 {'SA': [168, 148, 154], 'FO': [348, 358, 342], 'CP': [394, 394], 'CProh': [394, 394]}
+n40_dicht_s42104 nl 92 R2 294 {'SA': [70, 77, 71], 'FO': [285, 289, 277], 'CP': [294, 294], 'CProh': [294, 294]}
+n40_dicht_s42105 nl 97 R2 321 {'SA': [106, 114, 103], 'FO': [270, 274, 279], 'CP': [321, 321], 'CProh': [278, 421]}
+Bezug n10_locker_s40001 OPTIMAL Prüfer 0 Schranke 0.0 0.2 s
+Bezug n10_locker_s40002 OPTIMAL Prüfer 0 Schranke 0.0 0.2 s
+Bezug n10_locker_s40003 OPTIMAL Prüfer 0 Schranke 0.0 0.2 s
+Bezug n10_locker_s40004 OPTIMAL Prüfer 0 Schranke 0.0 0.3 s
+Bezug n10_locker_s40005 OPTIMAL Prüfer 2 Schranke 2.0 1.0 s
+Bezug n10_dicht_s40101 OPTIMAL Prüfer 0 Schranke 0.0 0.1 s
+Bezug n10_dicht_s40102 OPTIMAL Prüfer 0 Schranke 0.0 0.2 s
+Bezug n10_dicht_s40103 OPTIMAL Prüfer 0 Schranke 0.0 0.3 s
+Bezug n10_dicht_s40104 OPTIMAL Prüfer 0 Schranke 0.0 0.5 s
+Bezug n10_dicht_s40105 OPTIMAL Prüfer 0 Schranke 0.0 0.8 s
+Bezug n20_locker_s41001 OPTIMAL Prüfer 2 Schranke 2.0 2.7 s
+Bezug n20_locker_s41002 OPTIMAL Prüfer 0 Schranke 0.0 2.9 s
+Bezug n20_locker_s41003 OPTIMAL Prüfer 0 Schranke 0.0 1.8 s
+Bezug n20_locker_s41004 OPTIMAL Prüfer 0 Schranke 0.0 0.9 s
+Bezug n20_locker_s41005 OPTIMAL Prüfer 0 Schranke 0.0 2.3 s
+Bezug n20_dicht_s41101 OPTIMAL Prüfer 0 Schranke 0.0 4.1 s
+Bezug n20_dicht_s41102 FEASIBLE Prüfer 13 Schranke 0.0 30.0 s
+Bezug n20_dicht_s41103 OPTIMAL Prüfer 0 Schranke 0.0 8.4 s
+Bezug n20_dicht_s41104 FEASIBLE Prüfer 27 Schranke 0.0 30.0 s
+Bezug n20_dicht_s41105 FEASIBLE Prüfer 108 Schranke 0.0 30.0 s
+Nachtrag n40_dicht_s42101 SA 146
+Nachtrag n40_dicht_s42101 FO 243
+Nachtrag n40_dicht_s42102 SA 275
+Nachtrag n40_dicht_s42102 FO 629
+Nachtrag n40_dicht_s42103 SA 138
+Nachtrag n40_dicht_s42103 FO 352
+Dauer 1731 s
+GESAMT: 885 Prüfungen, 0 Fehler []

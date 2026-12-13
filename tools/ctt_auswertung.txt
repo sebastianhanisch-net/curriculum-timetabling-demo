@@ -1,0 +1,112 @@
+== Abstimmung ==
+SA gewählt {'T0': 10.0, 'Tend': 0.1} Zelle 7 von 8 Ränge [4.8333, 3.75, 6.4167, 4.75, 4.0, 3.3333, 5.9167, 3.0]
+FO gewählt {'mind_kurse': 4, 'teilzeit_s': 0.3} Zelle 1 von 12 Ränge [3.4167, 2.5833, 3.1667, 7.5, 2.8333, 4.5, 9.9167, 8.8333, 6.1667, 10.5833, 10.3333, 8.1667]
+
+== Instanzen: R2 | SA | FO | CP | CProh | Bestes | Schranke | bewiesen | Bezug ==
+n10_locker_s40001 22 2 6 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.2s
+n10_locker_s40002 28 2 21 [0, 1, 0] [0, 2, 1] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.2s
+n10_locker_s40003 22 2 5 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.2s
+n10_locker_s40004 22 2 13 [2, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.3s
+n10_locker_s40005 28 2 13 [2, 2, 2] [2, 2, 2] [2, 2] [2, 2] 2 2.0 True OPTIMAL 2 Schranke 2.0 1.0s
+n10_dicht_s40101 24 1 17 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.1s
+n10_dicht_s40102 24 1 24 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.2s
+n10_dicht_s40103 26 2 6 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.3s
+n10_dicht_s40104 28 2 20 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.5s
+n10_dicht_s40105 28 2 20 [1, 0, 0] [1, 1, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.8s
+n20_locker_s41001 52 4 26 [9, 10, 9] [3, 4, 7] [2, 2] [2, 2] 2 2.0 True OPTIMAL 2 Schranke 2.0 2.7s
+n20_locker_s41002 53 4 26 [2, 4, 2] [2, 0, 7] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 2.9s
+n20_locker_s41003 42 3 12 [0, 4, 4] [2, 2, 2] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 1.8s
+n20_locker_s41004 47 4 9 [0, 0, 0] [0, 0, 0] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 0.9s
+n20_locker_s41005 47 4 24 [6, 3, 3] [2, 4, 2] [0, 0] [0, 0] 0 0.0 True OPTIMAL 0 Schranke 0.0 2.3s
+n20_dicht_s41101 43 2 26 [5, 5, 7] [12, 6, 8] [0, 1] [18, 3] 0 0.0 True OPTIMAL 0 Schranke 0.0 4.1s
+n20_dicht_s41102 60 3 95 [10, 8, 9] [71, 71, 72] [95, 95] [145, 92] 8 0.0 False FEASIBLE 13 Schranke 0.0 30.0s
+n20_dicht_s41103 51 3 38 [3, 3, 4] [5, 9, 10] [37, 23] [8, 17] 0 0.0 True OPTIMAL 0 Schranke 0.0 8.4s
+n20_dicht_s41104 48 2 364 [34, 38, 31] [224, 218, 234] [92, 94] [50, 73] 27 0.0 False FEASIBLE 27 Schranke 0.0 30.0s
+n20_dicht_s41105 51 3 503 [74, 70, 70] [138, 137, 120] [198, 216] [134, 173] 70 0.0 False FEASIBLE 108 Schranke 0.0 30.0s
+n40_locker_s42001 99 7 38 [13, 16, 15] [24, 19, 14] [38, 38] [38, 38] 13 0.0 False 
+n40_locker_s42002 93 7 47 [6, 2, 7] [14, 7, 7] [47, 47] [47, 47] 2 0.0 False 
+n40_locker_s42003 106 8 26 [8, 4, 6] [5, 7, 6] [26, 26] [217, 26] 4 0.0 False 
+n40_locker_s42004 92 7 37 [29, 29, 16] [28, 26, 25] [26, 30] [37, 37] 16 0.0 False 
+n40_locker_s42005 103 7 45 [7, 8, 7] [18, 26, 23] [45, 45] [45, 45] 7 0.0 False 
+n40_dicht_s42101 108 5 321 [168, 182, 179] [250, 264, 240] [321, 321] [321, 321] 168 0.0 False 
+n40_dicht_s42102 100 5 713 [295, 305, 284] [656, 656, 638] [713, 691] [713, 713] 284 0.0 False 
+n40_dicht_s42103 108 5 394 [168, 148, 154] [348, 358, 342] [394, 394] [394, 394] 148 0.0 False 
+n40_dicht_s42104 92 4 294 [70, 77, 71] [285, 289, 277] [294, 294] [294, 294] 70 0.0 False 
+n40_dicht_s42105 97 5 321 [106, 114, 103] [270, 274, 279] [321, 321] [278, 421] 103 0.0 False 
+
+== Paare je Zelle (Mittel ± SE, besser/gleich/schlechter, Urteil) ==
+S locker: SA-CP: +0.2 ± 0.1 (0/3/2) nicht entschieden; FO-SA: +0.0 ± 0.2 (1/3/1) gleichauf; FO-CP: +0.2 ± 0.2 (0/4/1) gleichauf; CP-CProh: +0.0 ± 0.0 (0/5/0) gleichauf
+S dicht: SA-CP: +0.1 ± 0.1 (0/4/1) gleichauf; FO-SA: +0.1 ± 0.1 (0/4/1) gleichauf; FO-CP: +0.1 ± 0.1 (0/4/1) gleichauf; CP-CProh: +0.0 ± 0.0 (0/5/0) gleichauf
+S gesamt: SA-CP: +0.1 ± 0.1 (0/7/3) nicht entschieden; FO-SA: +0.0 ± 0.1 (1/7/2) gleichauf; FO-CP: +0.2 ± 0.1 (0/8/2) nicht entschieden; CP-CProh: +0.0 ± 0.0 (0/10/0) gleichauf
+M locker: SA-CP: +3.3 ± 1.2 (0/1/4) zurück; FO-SA: -1.3 ± 0.9 (3/1/1) nicht entschieden; FO-CP: +2.1 ± 0.5 (0/1/4) zurück; CP-CProh: +0.0 ± 0.0 (0/5/0) gleichauf
+M dicht: SA-CP: -60.4 ± 24.2 (4/0/1) vorn; FO-SA: +64.3 ± 34.2 (0/0/5) nicht entschieden; FO-CP: +3.9 ± 34.8 (3/0/2) gleichauf; CP-CProh: +13.8 ± 13.9 (2/0/3) gleichauf
+M gesamt: SA-CP: -28.5 ± 15.6 (4/1/5) nicht entschieden; FO-SA: +31.5 ± 19.5 (3/1/6) nicht entschieden; FO-CP: +3.0 ± 16.4 (3/1/6) gleichauf; CP-CProh: +6.9 ± 6.9 (2/5/3) gleichauf
+L locker: SA-CP: -25.3 ± 6.9 (5/0/0) vorn; FO-SA: +5.1 ± 2.6 (0/1/4) nicht entschieden; FO-CP: -20.2 ± 5.7 (5/0/0) vorn; CP-CProh: -20.9 ± 18.7 (2/3/0) nicht entschieden
+L dicht: SA-CP: -244.8 ± 43.6 (5/0/0) vorn; FO-SA: +200.1 ± 45.3 (0/0/5) zurück; FO-CP: -44.7 ± 9.6 (5/0/0) vorn; CP-CProh: -7.9 ± 5.6 (2/3/0) nicht entschieden
+L gesamt: SA-CP: -135.0 ± 42.1 (10/0/0) vorn; FO-SA: +102.6 ± 38.9 (0/1/9) zurück; FO-CP: -32.4 ± 6.7 (10/0/0) vorn; CP-CProh: -14.4 ± 9.5 (4/6/0) nicht entschieden
+
+== Je Instanz (Mittel über Seeds): FO besser als SA, FO schlechter als CP ==
+FO<SA (4, 17) FO>CP (13, 8)
+S False FO<SA 1 FO>CP 1 SA<CP 0 SA>CP 2
+S True FO<SA 0 FO>CP 1 SA<CP 0 SA>CP 1
+M False FO<SA 3 FO>CP 4 SA<CP 0 SA>CP 4
+M True FO<SA 0 FO>CP 2 SA<CP 4 SA>CP 1
+L False FO<SA 0 FO>CP 0 SA<CP 5 SA>CP 0
+L True FO<SA 0 FO>CP 0 SA<CP 5 SA>CP 0
+
+== Beweis und Bestes ==
+S bewiesen 10 von 10 | Bestes erreicht SA 27/30; FO 26/30; CP 20/20 | Status CP {'OPTIMAL': 20} | Status CProh {'OPTIMAL': 20}
+    False bewiesen 5 Optima/Bestes [0, 0, 0, 0, 2]
+    True bewiesen 5 Optima/Bestes [0, 0, 0, 0, 0]
+M bewiesen 7 von 10 | Bestes erreicht SA 7/30; FO 4/30; CP 11/20 | Status CP {'OPTIMAL': 11, 'FEASIBLE': 9} | Status CProh {'OPTIMAL': 10, 'FEASIBLE': 10}
+    False bewiesen 5 Optima/Bestes [2, 0, 0, 0, 0]
+    True bewiesen 2 Optima/Bestes [0, 8, 0, 27, 70]
+L bewiesen 0 von 10 | Bestes erreicht SA 11/30; FO 0/30; CP 0/20 | Status CP {'FEASIBLE': 20} | Status CProh {'FEASIBLE': 20}
+    False bewiesen 0 Optima/Bestes [13, 2, 4, 16, 7]
+    True bewiesen 0 Optima/Bestes [168, 284, 148, 70, 103]
+S CP-SAT 4 s: bewiesene Läufe 20 längste Wanduhr 1.08 s
+M CP-SAT 4 s: bewiesene Läufe 11 längste Wanduhr 3.97 s
+S Bezug: alle OPTIMAL True größte Zeit 1.03 s
+M locker Bezug: OPTIMAL 5 größte Zeit 2.87 s
+M dicht: SA (4 s, Seeds) gegen CP-SAT Bezug 30 s, CP-SAT 4 s Mittel
+    n20_dicht_s41101 SA [5, 5, 7] SA-Mittel 5.67 CP4 0.5 CP30 0 OPTIMAL SA vorn gegen CP30: False gegen CP4: False
+    n20_dicht_s41102 SA [10, 8, 9] SA-Mittel 9.0 CP4 95.0 CP30 13 FEASIBLE SA vorn gegen CP30: True gegen CP4: True
+    n20_dicht_s41103 SA [3, 3, 4] SA-Mittel 3.33 CP4 30.0 CP30 0 OPTIMAL SA vorn gegen CP30: False gegen CP4: True
+    n20_dicht_s41104 SA [34, 38, 31] SA-Mittel 34.33 CP4 93.0 CP30 27 FEASIBLE SA vorn gegen CP30: False gegen CP4: True
+    n20_dicht_s41105 SA [74, 70, 70] SA-Mittel 71.33 CP4 207.0 CP30 108 FEASIBLE SA vorn gegen CP30: True gegen CP4: True
+
+== L: CP-SAT gegen Startlösung ==
+gleich R2 17 besser 3 schlechter 0 von 20 [('n40_locker_s42004', 26, 37), ('n40_locker_s42004', 30, 37), ('n40_dicht_s42102', 691, 713)]
+
+== Zielwert-Falle (CProh) ==
+S Zielwert über Prüfer in 0 von 20, größter Überhang 0.0 (n10_locker_s40001 Zielwert 0.0 Prüfer 0)
+   CP beidseitig: über Prüfer in 0 von 20
+M Zielwert über Prüfer in 7 von 20, größter Überhang 11.0 (n20_dicht_s41105 Zielwert 145.0 Prüfer 134)
+   CP beidseitig: über Prüfer in 0 von 20
+L Zielwert über Prüfer in 20 von 20, größter Überhang 350.0 (n40_dicht_s42101 Zielwert 671.0 Prüfer 321)
+   CP beidseitig: über Prüfer in 0 von 20
+
+== Z4: CP-SAT beidseitig gegen CP-SAT roh (gepaart je Größe) ==
+S +0.0 ± 0.0 (0/10/0) gleichauf
+M +6.9 ± 6.9 (2/5/3) gleichauf
+L -14.4 ± 9.5 (4/6/0) nicht entschieden
+
+== Streuung (mittlere Spanne, größte) und Rangwechsel FO/SA ==
+S SA 0,4 (max 2); FO 0,3 (max 2); CP 0,0 (max 0) | Rangwechsel 0 von 10
+M SA 2,6 (max 7); FO 5,9 (max 18); CP 3,5 (max 18) | Rangwechsel 3 von 10
+L SA 9,9 (max 21); FO 10,9 (max 24); CP 2,6 (max 22) | Rangwechsel 3 von 10
+
+== Eigene Einheiten ==
+S SA Bewertungen Median 195872.0 Spanne 160256 232704 | FO Teilmodelle Median 95.5 optimal gelöst 0.99 | FO ohne Verbesserung 0 von 30
+M SA Bewertungen Median 173056.0 Spanne 133376 213760 | FO Teilmodelle Median 58.0 optimal gelöst 0.99 | FO ohne Verbesserung 0 von 30
+L SA Bewertungen Median 172160.0 Spanne 134464 199424 | FO Teilmodelle Median 32.5 optimal gelöst 0.97 | FO ohne Verbesserung 0 von 30
+
+== Nachtrag 20 s ==
+n40_dicht_s42101 SA 146 
+n40_dicht_s42101 FO 243 216
+n40_dicht_s42102 SA 275 
+n40_dicht_s42102 FO 629 213
+n40_dicht_s42103 SA 138 
+n40_dicht_s42103 FO 352 220
+
+Namen: {'SA': 'Lokalsuche (SA)', 'FO': 'Fix-and-Optimize', 'CP': 'CP-SAT', 'CProh': 'CP-SAT (Modell der Vormessung)'}

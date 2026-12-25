@@ -14,7 +14,7 @@ Ein Vorlesungsplan hat **harte Regeln** (keine Überschneidung im selben Curricu
 
 * **Kulisse:** erfundene Hochschule, 5 Tage × 6 Stunden. Kurs = Lehrkraft, Zahl der Vorlesungen (1 bis 4), Mindesttage, Studierende; Curricula = Kursgruppen, die sich nicht überschneiden dürfen; Räume mit 40, 60, 80 oder 120 Plätzen (der größte hat immer 120); Sperrzeiten je Lehrkraft. Alle Instanzen sind erfunden („Kurs 7“, „Lehrkraft 3“).
 * **Hart** (je 1000 Strafpunkte): jede Vorlesung genau einmal, Raum doppelt (je Paar), Konflikt (dieselbe Lehrkraft oder je gemeinsames Curriculum in derselben Stunde, je Paar), Sperrzeit.
-* **Weich** mit Gewichten 1/5/2/1: Plätze zu wenig (je Platz), fehlender Mindesttag (je Tag), Einzelstunde eines Curriculums (Vorlesung ohne Nachbarstunde desselben Curriculums am selben Tag), Springstunde einer Lehrkraft (nicht Teil von ITC 2007). Die Raumstabilität aus ITC 2007 fehlt bewusst. Die Gewichte 1, 5, 2 sind aus dem Gedächtnis der Beschreibung von ITC 2007 Track 3 übernommen und vor einer Veröffentlichung am Original zu prüfen.
+* **Weich** mit Gewichten 1/5/2/1: Plätze zu wenig (je Platz), fehlender Mindesttag (je Tag), Einzelstunde eines Curriculums (Vorlesung ohne Nachbarstunde desselben Curriculums am selben Tag), Springstunde einer Lehrkraft (nicht Teil von ITC 2007). Die Raumstabilität aus ITC 2007 fehlt bewusst. Die Gewichte 1, 5, 2 sind die der ITC-2007-Fassung, wie Bellio u. a. (*Feature-based tuning of simulated annealing applied to the curriculum-based course timetabling problem*, arXiv 1409.7186, Abschnitt 4.3) sie angeben (dort auch Raumstabilität mit Gewicht 1).
 * **Kosten** = 1000 × harte Verletzungen + gewichtete weiche Strafpunkte, **immer vom eigenen Prüfer** (`ctt_pruefer.py`, über alle Paare von Vorlesungen). Eine Lücke (Wert − Optimum) ÷ Optimum gibt es nur, wo das Optimum bewiesen und größer als 0 ist; die meisten Optima sind hier 0, darum steht jeder Vergleich in **Strafpunkten**.
 * **Erzeuger** (`ctt_instanz.erzeuge`, SplitMix64): Familien *locker* (Räume zur Hälfte belegt, 10 % Sperrzeiten, Curricula mit 3 bis 4 Kursen) und *dicht* (80 %, 20 %, 4 bis 6 Kurse); Größen klein/mittel/groß = 10/20/40 Kurse. Instanz-Seeds der Messung 40001 ff., der Abstimmung 90001 ff.
 * Das vollständige CP-SAT-Modell steht im Expander „📐 Mathematische Formulierung“ der App.
@@ -24,7 +24,7 @@ Ein Vorlesungsplan hat **harte Regeln** (keine Überschneidung im selben Curricu
 * **Startlösung** aller Verfahren: Faustregel R2 (Kurs mit den wenigsten zulässigen Stunden zuerst, billigste Stunde; Gleichstände über Zufalls-Seed 0). Ihre Zeit zählt nicht.
 * **Lokalsuche: Simulated Annealing (SA)** (`ctt_sa.py`): Verschieben oder Tauschen, Metropolis-Annahme, geometrische Abkühlung; Delta-Bewertung über Belegungszähler (`ctt_zustand.py`).
 * **CP-SAT** (`ctt_cpsat.py`, OR-Tools, ein Worker, Startlösung als Hinweis): je Regel eine Funktion (`add_anzahl`, `add_raum`, `add_konflikt`, `add_sperre`, `add_weich_*`). Die Hilfsgrößen der weichen Regeln sind **beidseitig gebunden**; zum Vergleich läuft das Modell der Vormessung mit nur unteren Schranken mit („CP-SAT-roh“).
-* **Fix-and-Optimize (FO)** (`ctt_fo.py`): je Schritt ganze Curricula frei, bis eine Mindestzahl Kurse frei ist; der Rest samt Räumen bleibt fest; das Teilmodell löst CP-SAT mit kurzer Zeitgrenze und dem aktuellen Plan als Hinweis; angenommen wird, wenn die Prüferkosten nicht steigen. Eine einfache Fassung, kein Nachbau eines veröffentlichten Verfahrens.
+* **Fix-and-Optimize (FO)** (`ctt_fo.py`): je Schritt ganze Curricula frei, bis eine Mindestzahl Kurse frei ist; der Rest samt Räumen bleibt fest; das Teilmodell löst CP-SAT mit kurzer Zeitgrenze und dem aktuellen Plan als Hinweis; angenommen wird, wenn die Prüferkosten nicht steigen. Eine einfache Fassung, kein Nachbau eines veröffentlichten Verfahrens. Frei werden nur Kurse aus Curricula: Ein Kurs ohne Curriculum bleibt für den ganzen Lauf auf seinem Platz aus der Startlösung. In den Plänen der Messung sind das bei den kleinen 0 bis 2 von 10, bei den mittleren 0 bis 6 von 20 und bei den großen 4 bis 10 von 40 Kursen (`test_kurse_ohne_curriculum`); wie viel das Ergebnis davon abhängt, ist nicht gemessen.
 * **Zähleinheit:** Prüferkosten nach **4 s Wanduhr** je Lauf, ein Worker; dazu je Verfahren die eigene Einheit (SA: Bewertungen, FO: Teilmodelle, CP-SAT: Status und Schranke). Modellbau zählt bei CP-SAT und FO zum Budget. Der Rechner war während der Messung durch andere Rechnungen belastet: Sekunden sind Bänder.
 * **Entscheidungsregel** (vor der Messung im Kopf von `tools/ctt_messung.py` festgelegt): gepaarte Differenz der Mittel je Instanz; „vorn“ bei Mittel < −2 Standardfehler **und** besser auf mindestens 2/3 der Instanzen mit verschiedenem Wert; „gleichauf“ bei |Mittel| ≤ 1 Standardfehler oder lauter Gleichständen; sonst „nicht entschieden“. Je Größe 10 Instanzen, je Zelle (Größe × Dichte) 5; SA und FO je 3 Lauf-Seeds, CP-SAT 2.
 * **Abstimmung** auf getrennten Instanzen (Seeds 9xxxx, Lauf-Seed 9001): SA T0 ∈ {0,5; 1; 3; 10} × Tend ∈ {0,02; 0,1}, FO mindestens {4, 8, 12, 16} Kurse frei × Teilzeit {0,15; 0,3; 1,0} s; Wahl nach mittlerem Rang.
@@ -92,8 +92,8 @@ Fehler in einer Vorlage: Die Vormessung speicherte vom Verlauf nur die letzten 4
 * Erfundene Instanzen eines eigenen Erzeugers; neun der zehn kleinen Optima sind 0. Schwer im schlimmsten Fall heißt nicht schwer im Zufall.
 * Ein Worker, 4 s, belasteter Rechner: Sekunden sind Bänder, die Läufe sind nicht bitgleich wiederholbar (nachgerechnet sind die Pläne).
 * Je Zelle nur 5 Pläne; die Urteile folgen der vorab festgelegten Rauschregel.
-* Fix-and-Optimize ist eine eigene, einfache Fassung (Nachbarschaft aus ganzen Curricula, CP-SAT als Unterlöser); kein Nachbau eines veröffentlichten Verfahrens.
-* Keine Raumstabilität, Springstunde statt ITC-Regel: ITC-ähnlich, nicht ITC 2007. Die Gewichte 1, 5, 2 sind nicht am Original geprüft.
+* Fix-and-Optimize ist eine eigene, einfache Fassung (Nachbarschaft aus ganzen Curricula, CP-SAT als Unterlöser; Kurse ohne Curriculum werden nie frei); kein Nachbau eines veröffentlichten Verfahrens.
+* Keine Raumstabilität, Springstunde statt ITC-Regel: ITC-ähnlich, nicht ITC 2007.
 * Umplanen nur am Handbeispiel.
 
 Diese Demo ist KI-gestützt entstanden (Idee, Modell, Code und Texte); geprüft wird automatisiert durch die Tests oben.
@@ -162,7 +162,7 @@ pip install -r requirements-dev.txt
 pytest tests/ -v
 ```
 
-193 Tests (Stand beim Bau; die Orakel laufen im Repo mit 12 Zufallsinstanzen, `ORAKEL_N` setzt mehr).
+194 Tests (Stand 2026-12-25; die Orakel laufen im Repo mit 12 Zufallsinstanzen, `ORAKEL_N` setzt mehr).
 
 Gebaut mit Streamlit, Plotly und OR-Tools (CP-SAT).
 

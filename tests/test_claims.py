@@ -279,3 +279,22 @@ def test_preset_verdikte(name):
     else:
         assert kind == "success" and "**Lokalsuche (SA)** schlägt beide" in text
         assert sum(z["kosten"] == z["r2"] for z in _laeufe("CP", "L", True)) == 9 and "9 von 10" in hilfe
+
+
+def test_kurse_ohne_curriculum():
+    # README und App: Kurse, die in keinem Curriculum liegen, gibt Fix-and-Optimize nie frei.
+    from ctt_instanz import GROESSEN, erzeuge
+    from ctt_rng import SplitMix64
+    from ctt_fo import waehle_nachbarschaft
+
+    spannen = {}
+    seeds = {(r["groesse"], r["dicht"], r["seed"]) for r in DA.lade()["haupt"]}
+    for groesse, dicht, seed in seeds:
+        inst = erzeuge(GROESSEN[groesse], dicht, seed)
+        in_curricula = set().union(*inst.curricula)
+        ohne = inst.nc - len(in_curricula)
+        lo, hi = spannen.get(groesse, (ohne, ohne))
+        spannen[groesse] = (min(lo, ohne), max(hi, ohne))
+        assert waehle_nachbarschaft(inst, SplitMix64(1), inst.nc)["kurse"] == in_curricula
+    assert spannen == {"S": (0, 2), "M": (0, 6), "L": (4, 10)}
+    assert len(seeds) == 30

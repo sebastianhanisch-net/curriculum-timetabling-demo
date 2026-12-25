@@ -184,8 +184,12 @@ def exp4_text():
     return f"""
 **Fix-and-Optimize** hält einen Teil des Plans fest und lässt den Löser nur den Rest neu setzen. Das Teilproblem ist klein genug für einen
 Beweis in Bruchteilen einer Sekunde, aber das Ergebnis hängt davon ab, **was** frei wird: Liegt der Fehler im festgehaltenen Teil,
-findet der Schritt ihn nicht. Fix-and-Optimize gehört zu den Matheuristiken; laut Suchtreffern (nicht am Original geprüft) nutzte das
-Siegerteam von ITC 2019 einen solchen Ansatz, dort auf einer anderen Aufgabe (mit Zuteilung der Studierenden), parallel und ohne enge Zeitgrenze.
+findet der Schritt ihn nicht. In der Messung gibt Fix-and-Optimize nur ganze Curricula frei (die Wahl „Tag frei“ unten gibt es nur am
+Handbeispiel): Kurse, die in keinem Curriculum liegen (in den 10 großen Plänen 4 bis 10 von 40), bleiben auf ihrem Platz aus dem
+Startplan; wie viel das ausmacht, ist nicht gemessen.
+Fix-and-Optimize gehört zu den Matheuristiken. Den Wettbewerb ITC 2019 gewann nach der Übersicht von Ceschia, Di Gaspero und Schaerf (2022)
+das Team DSU mit einer Fix-and-Optimize-Matheuristik, dort auf einer anderen Aufgabe (mit Zuteilung der Studierenden) und ohne Zeit- und
+Technikgrenzen.
 
 Das Handbeispiel ab dem Startplan P0 ({b['kosten']} Strafpunkte: {teile}):
 """
@@ -205,7 +209,7 @@ GRENZEN = """
 |---|---|---|
 | **Ein Worker, 4 s je Verfahren** | CP-SAT nutzt sonst mehrere Suchstrategien parallel; mit mehr Kernen oder mehr Zeit kann sich die Grenze verschieben (nicht gemessen; nur ein Nachtrag mit 20 s für Lokalsuche und Fix-and-Optimize). | eigene Messung mit mehr Workern |
 | **Erfundene Instanzen eines Erzeugers** | Viele Optima sind hier 0: Zufallsinstanzen sind oft leichter als echte Pläne. Schwer im schlimmsten Fall heißt nicht schwer im Zufall. | Benchmark-Instanzen (ITC 2007) wären der nächste Schritt |
-| **Einfache Fix-and-Optimize-Fassung** | Teilmodell mit CP-SAT, Bruchteile einer Sekunde je Schritt, Nachbarschaft aus ganzen Curricula. Andere Nachbarschaften, MIP-Unterlöser oder längere Teilzeiten sind nicht gemessen. | – |
+| **Einfache Fix-and-Optimize-Fassung** | Teilmodell mit CP-SAT, Bruchteile einer Sekunde je Schritt, Nachbarschaft aus ganzen Curricula (Kurse ohne Curriculum werden nie frei; in den großen Plänen 4 bis 10 von 40). Andere Nachbarschaften, MIP-Unterlöser oder längere Teilzeiten sind nicht gemessen. | – |
 | **Keine Raumstabilität, Springstunde statt ITC-Regel** | Mit der Raumstabilität aus ITC 2007 ändern sich die Zahlen; das Modell ist ITC-ähnlich, nicht ITC. | – |
 | **Prüferkosten als einzige Zahl** | Der Zielwert eines Lösers ist nur so gut wie sein Modell (Experiment „Die Zielwert-Falle“). | – |
 """
@@ -220,7 +224,7 @@ und gelten für diese Instanzen, Zeiten und Einstellungen. Die Abstimmung von Lo
 
 **Bekannte Probleme und Unsicherheiten.** Die eingefrorenen Läufe hängen an der Wanduhr und lassen sich nicht bitgleich wiederholen;
 nachgerechnet sind die Pläne (Prüfer), nicht die Zeiten. Die Live-Rechnung nutzt eine feste Zahl von Bewertungen statt der Wanduhr.
-Die Gewichte 1, 5, 2 der ITC-Regeln sind nicht am Original geprüft. Nur an erfundenen Beispielen geprüft.
+Die Gewichte 1, 5, 2 sind die der ITC-2007-Fassung, wie Bellio u. a. (arXiv 1409.7186, Abschnitt 4.3) sie angeben. Nur an erfundenen Beispielen geprüft.
 """
 
 FORMULIERUNG = [
@@ -274,7 +278,7 @@ Der Prüfer zählt dieselben vier Strafen aus der Definition (über alle Paare v
 im Modell sind harte Verletzungen ausgeschlossen. **Modell der Vormessung:** dieselben Regeln, aber nur die unteren Schranken
 ($u_{cd} \le \sum_{p \in d} y_{cp}$, $m_c \ge w_c - \sum_d u_{cd}$, $e_{qp} \ge \dots$, $g_{tp} \ge \dots$): Beim Optimum stimmt der Zielwert,
 bei einem Plan unter der Zeitgrenze kann er über den Prüferkosten liegen (Experiment „Die Zielwert-Falle“).
-Die Gewichte 1, 5, 2 folgen der Beschreibung von ITC 2007 Track 3 (aus dem Gedächtnis übernommen, vor einer Veröffentlichung am Original
-zu prüfen); die Springstunde ist nicht Teil von ITC 2007, die dortige Raumstabilität fehlt hier bewusst.
+Die Gewichte 1, 5, 2 sind die der ITC-2007-Fassung, wie Bellio u. a. (arXiv 1409.7186, Abschnitt 4.3) sie angeben; die
+Springstunde ist nicht Teil von ITC 2007, die dortige Raumstabilität (Gewicht 1) fehlt hier bewusst.
 """,
 ]

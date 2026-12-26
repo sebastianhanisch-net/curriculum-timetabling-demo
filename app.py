@@ -75,6 +75,19 @@ with st.container(key="kopf"):
     st.title("🎓 Vorlesungsplan – hart und weich")
 st.markdown(T.EINLEITUNG)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/vorlesungsplan-bauen-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Vorlesungsplan hat Regeln, die ohne Ausnahme gelten, etwa dass niemand zwei Vorlesungen zugleich hat, und Wünsche, deren Verletzung Strafpunkte kostet. Diese Demo baut erfundene Pläne und lässt drei Verfahren denselben Startplan verbessern.
+
+Ein Löser kann beweisen, dass es keinen besseren Plan gibt; in diesen Plänen gelang ihm das in der kurzen Rechenzeit nur bei den kleineren. Eine Lokalsuche, die immer wieder eine Vorlesung verschiebt, liefert dagegen auch bei großen Plänen Verbesserungen, ohne zu wissen, wie weit sie vom besten entfernt ist. Ein guter Plan ist also noch nicht bewiesen der beste.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/vorlesungsplan-bauen-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert der Vergleich", expanded=True):
     st.markdown(T.so_funktioniert())
 
@@ -255,6 +268,23 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
     st.markdown(T.ANNAHMEN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/vorlesungsplan-bauen-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind Kurse mit ihren Vorlesungen, Lehrkräfte, Räume, Studierendengruppen (Curricula) und gesperrte Stunden. Gesucht ist für jede Vorlesung eine Stunde und ein Raum, sodass keine harte Regel verletzt ist und die Strafpunkte der weichen Wünsche möglichst klein sind.
+
+| Symbol | Bedeutung |
+|---|---|
+| $c, p, r$ | Kurs, Periode (Tag und Stunde), Raum |
+| $y_{cp}$ | Kurs $c$ hat in Periode $p$ eine Vorlesung (ja oder nein) |
+| $z_{cpr}$ | diese Vorlesung liegt in Raum $r$ |
+| $L_c, w_c, s_c$ | Vorlesungen, Mindesttage, Studierende des Kurses $c$ |
+| $k_r$ | Plätze des Raums $r$ |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/vorlesungsplan-bauen-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     for block in T.FORMULIERUNG:
         st.markdown(block)
 
